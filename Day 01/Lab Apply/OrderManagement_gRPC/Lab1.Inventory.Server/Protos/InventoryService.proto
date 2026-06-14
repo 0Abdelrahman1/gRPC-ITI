@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option csharp_namespace = "Lab1.Inventory.Server.Protos";
+
+service InventoryService
+{
+	rpc DeductQuantity(DeductRequest) returns (DeductResponse);
+}
+
+message DeductRequest
+{
+	int32 itemId = 1;
+	int32 quantity = 2;
+}
+
+message DeductResponse
+{
+	bool success = 1;
+	string message = 2;
+}

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lab2.Inventory.Server/Lab2.Inventory.Server.csproj" />
+  <Project Path="Lab2.OrderService.Client/Lab2.OrderService.Client.csproj" />
+  <Project Path="Lab2.Payment.Server/Lab2.Payment.Server.csproj" />
+  <Project Path="SharedLists/SharedLists.csproj" />
+</Solution>

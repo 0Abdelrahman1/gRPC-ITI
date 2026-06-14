@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option csharp_namespace = "Lab2.OrderService.Client.Protos";
+
+service OrderService
+{
+	rpc CreateOrder(CreateOrderRequest) returns (CreateOrderResponse);
+}
+
+message CreateOrderRequest
+{
+	int32 OrderId = 1;
+	int32 UserId = 2;
+	message Item
+	{
+		int32 ItemId = 1;
+		int32 Quantity = 2;
+	}
+	repeated Item Items = 3;
+}
+
+message CreateOrderResponse
+{
+	bool success = 1;
+	string message = 2;
+}

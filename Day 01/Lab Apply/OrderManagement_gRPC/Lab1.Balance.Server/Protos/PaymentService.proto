@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option csharp_namespace = "Lab1.Balance.Server.Protos";
+
+service PaymentService {
+	rpc DeductBalance(DeductRequest) returns (DeductResponse);
+}
+
+message DeductRequest {
+	int32 userId = 1;
+	double balance = 2;
+}
+
+message DeductResponse {
+	bool success = 1;
+	string message = 2;
+}
