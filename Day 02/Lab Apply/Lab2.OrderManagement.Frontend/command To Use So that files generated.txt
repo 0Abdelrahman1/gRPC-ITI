@@ -1,0 +1,6 @@
+protoc `
+  --plugin=protoc-gen-grpc-web=C:\Users\::YOUR_USERNAME::\AppData\Roaming\npm\protoc-gen-grpc-web.cmd `
+  -I=src/protos `
+  src/protos/Order.proto `
+  --js_out=import_style=commonjs,binary:src/generated `
+  --grpc-web_out=import_style=commonjs,mode=grpcwebtext:src/generated
